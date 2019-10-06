@@ -142,13 +142,19 @@ Used to create a decision structure which allows the program to have more than o
 
 _Is it cold outside? If yes, wear a coat._
 ### Relational Operators
+```
 >  - Greater than
-<  - Less than
->= - Greater than or equal to
-<= - Less than or equal to
-== - Equal to
-!= - Not equal to
 
+<  - Less than
+
+>= - Greater than or equal to
+
+<= - Less than or equal to
+
+== - Equal to
+
+!= - Not equal to
+```
 Let's put this together. 
 
 ```    
@@ -163,3 +169,13 @@ Let's put this together.
     System.out.print(name+ " has got a grade of A on math exam");
  } 
 ```
+
+## Logical Operators
+Connect two or more relational expressions.
+###  && 
+AND - Connects two expressions, and both expressions must be *true* for the expression to be *true*.
+###  ||
+OR- Connects two expressions, and one or both expressions must be *true* for the expression to be *true*.
+###  !
+NOT - Reverses the evaluation of an expression
+
