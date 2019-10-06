@@ -28,6 +28,7 @@ _**Java virtual machine (JVM)**_
 _**What is an object?**_
 An object is a self-contained entity that contains attributes and behavior, and nothing more. 
 Let's consider an example of a Person. 
+
 What attributes can a person have? Some common ones include:
 * Name
 * Age
