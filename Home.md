@@ -179,3 +179,31 @@ OR- Connects two expressions, and one or both expressions must be *true* for the
 ###  !
 NOT - Reverses the evaluation of an expression
 
+## Loops
+A loop is a part of program that repeats
+### while Loop
+While the expression is true, keeps evaluating
+```
+while (temperature < 70) {
+  System.out.println("Too cold. Don't go outdoors.");
+  temperature = //what is the temperature
+}
+System.out.println("It is pleasant outside.");
+```
+
+### do-while Loop
+It is a **post-test** loop, which means it will execute code expression at-least one time, and test condition at the end.
+```
+do {
+ Statement
+} while (expression);
+```
+
+### for Loop
+The *for* lop is performing a known number of iterations.
+``` 
+for (Initialize; Test; Update) {
+ Statement
+}
+```
+ 
