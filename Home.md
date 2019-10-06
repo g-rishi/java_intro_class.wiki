@@ -10,8 +10,11 @@ Java technology is used to develop applications for a **wide** range of **enviro
 `Wide`: Mobile Applications (such as Android apps), Scientific, Enterprise and Web Applications 
 
 ## Java platform overview
+
 _**The Java language**_
 * Like any programming language, the Java language has its own structure, syntax rules, and programming paradigm. ![Java Syntax](https://media.giphy.com/media/8L2mc89iC1fTq/giphy.gif)
 * The Java language’s programming paradigm is based on the concept of OOP, which the language’s features support.
+* _Code blocks_ are modularized into methods and delimited by braces ({ and }), and variables are declared before they are used.
 
- 
+_**The Java compiler**_
+Source code is written by programmers in **.java** file. These .java files are converted to bytecode and saved in .class files by the java compiler. ![Byte Code](https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif)
