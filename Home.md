@@ -114,3 +114,5 @@ Other important notes about working with data types
 * Integer division
 * Math class
 
+### Create named constants
+Use _final_ keyword to indicate that the variable cannot change during the execution of programs. Example, PI value, interest rate etc. 
