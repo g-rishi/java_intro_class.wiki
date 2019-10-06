@@ -27,7 +27,7 @@ _**Java virtual machine (JVM)**_
 ## Object-oriented programming concepts and principles
 _**What is an object?**_
 An object is a self-contained entity that contains attributes and behavior, and nothing more. 
-Let's consider an example of a Person. 
+Let's consider an example of a _Person_. 
 
 What attributes can a person have? Some common ones include:
 * Name
