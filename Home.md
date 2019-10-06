@@ -17,4 +17,10 @@ _**The Java language**_
 * _Code blocks_ are modularized into methods and delimited by braces ({ and }), and variables are declared before they are used.
 
 _**The Java compiler**_
+
 Source code is written by programmers in **.java** file. These .java files are converted to bytecode and saved in .class files by the java compiler. ![Byte Code](https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif)
+
+_**Java virtual machine (JVM)**_
+* When you run a program, the JVM reads and interprets .class files and executes the program’s instructions on the native hardware platform for which the JVM was written. 
+* The JVM is the heart of the Java language’s “write-once, run-anywhere” principle.
+
