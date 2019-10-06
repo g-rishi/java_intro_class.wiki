@@ -141,3 +141,25 @@ Use _final_ keyword to indicate that the variable cannot change during the execu
 Used to create a decision structure which allows the program to have more than one path of execution. The _if_ statement causes one or more statements to execute only when the statement is *true*.
 
 _Is it cold outside? If yes, wear a coat._
+### Relational Operators
+>  - Greater than
+<  - Less than
+>= - Greater than or equal to
+<= - Less than or equal to
+== - Equal to
+!= - Not equal to
+
+Let's put this together. 
+
+```    
+ Scanner keyboard = new Scanner(System.in);
+ System.out.print("Enter your name: ");
+ String name;
+ name = keyboard.nextLine();
+ System.out.print("Enter your score on math exam: ");
+ float math_score;
+ math_score = keyboard.nextFloat();
+ if (math_score > 90) {
+    System.out.print(name+ " has got a grade of A on math exam");
+ } 
+```
