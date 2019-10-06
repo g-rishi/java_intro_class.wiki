@@ -47,7 +47,7 @@ Basic Intro is done! Let's code away!!
 ***
 ```
 //This is a simple Java program.
-class Simple {
+public class Simple {
   public static void main(String[] args) {
     System.out.println("Programming is great fun!");
   }
@@ -57,5 +57,8 @@ class Simple {
 Let's deconstruct the above code -
 * The "//" marks the beginning of a comment. Anything you type here is ignored by the compiler. Mostly used for documentation.
 
-* _class _Simple
+* _class_ Simple - This is called class header and marks the beginning of a class definition. For now, remember that Java program requires at-least one class. So, what about `public`, `class`, and `Simple`. Do the have meanings? Yes
+* * public is a java keyword. Written as-is in lowercase. It is called an _access specifier_, and controls access. _public_ means that this is "open to public".
+* * class like mentioned above indicates the beginning of class definition.
+* * Simple is the class name. You can customize this. Call it Pizza, Dog, anything... 
 
