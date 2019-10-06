@@ -13,7 +13,7 @@ Java technology is used to develop applications for a **wide** range of **enviro
 
 _**The Java language**_
 * Like any programming language, the Java language has its own structure, syntax rules, and programming paradigm. ![Java Syntax](https://media.giphy.com/media/8L2mc89iC1fTq/giphy.gif)
-* The Java language’s programming paradigm is based on the concept of OOP, which the language’s features support.
+* The Java language’s programming paradigm is based on the concept of Object Oriented Programming (OOP), which the language’s features support.
 * _Code blocks_ are modularized into methods and delimited by braces ({ and }), and variables are declared before they are used.
 
 _**The Java compiler**_
