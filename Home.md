@@ -24,3 +24,14 @@ _**Java virtual machine (JVM)**_
 * When you run a program, the JVM reads and interprets .class files and executes the program’s instructions on the native hardware platform for which the JVM was written. 
 * The JVM is the heart of the Java language’s “write-once, run-anywhere” principle.
 
+## Object-oriented programming concepts and principles
+_**What is an object?**_
+An object is a self-contained entity that contains attributes and behavior, and nothing more. 
+Let's consider an example of a Person. 
+What attributes can a person have? Some common ones include:
+* Name
+* Age
+* Height
+* Weight
+* Profession 
+* Gender
