@@ -53,3 +53,9 @@ class Simple {
   }
 }
 
+***
+Let's deconstruct the above code -
+* The "//" marks the beginning of a comment. Anything you type here is ignored by the compiler. Mostly used for documentation.
+
+* _class _Simple
+
