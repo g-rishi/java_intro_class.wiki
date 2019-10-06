@@ -116,3 +116,21 @@ Other important notes about working with data types
 
 ### Create named constants
 Use _final_ keyword to indicate that the variable cannot change during the execution of programs. Example, PI value, interest rate etc. 
+
+### Reading keyboard input
+`Scanner keyboard = new Scanner(System.in);`
+* System.in - refers to the standard input device. Sorry, it is not as straightforward. We will re-visit what's going on here in a bit. But know that this enables entry from keyboard.
+
+```
+    Scanner keyboard = new Scanner(System.in);
+  
+    System.out.print("Enter your name: ");
+    String name;
+    name = keyboard.nextLine();
+  
+    System.out.print("Enter your account balance: ");
+    float account_balance;
+    account_balance = keyboard.nextFloat();
+    
+    System.out.print(name+ " has an account balance of $"+account_balance);
+```
