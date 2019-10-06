@@ -62,3 +62,48 @@ Let's deconstruct the above code -
 * * class like mentioned above indicates the beginning of class definition.
 * * Simple is the class name. You can customize this. Call it Pizza, Dog, anything... 
 
+* `public static void main(String[] args)` - This is called _method header_. Every stand-alone java program must have this. This is the "Start" button. So many words, but for now just know that **main** is the name of the method, and rest of the words are required to properly define it.
+
+* `System.out.println("Programming is great fun!");` - This prints the sentence to the screen. Anything within quotation marks("") is called _string literal_.
+
+* Semicolons are used after a statement. They are not required for comments, class header, method header, brace } character.
+
+***
+Variables and Literals
+
+A variable is a named storage location in computer memory. A literal is a value that is written into the code of a program.
+``` 
+  public static void main(String[] args) {
+    int value;
+
+    value = 5;
+    System.out.print("The variable is ");
+    System.out.println(value);
+  }
+```
+* `int value;` - Variable definition
+* `value = 5;` - Variable decleration
+* Literal is 5, commonly assigned to a variable. 
+
+***
+## What is int?
+int is Integer (a primitive data type) and a type of keyword.
+Basic data types:
+int - Integer (ranges from -2,147,483,648 to 2,147,483,647)
+float, double - Handles decimals
+String - string literals. 
+
+```
+    float account_balance;
+    int miles;
+    String name;
+    
+    account_balance = 1100.12f;
+    miles = 5;
+    name = "John Doe";
+    System.out.print(name+ " has an account balance of $"+account_balance);
+    System.out.println(". Library is about "+miles+" miles away from where "
+    +name+"'s apartment'");
+```
+Arithmetic Operators
+`+,-,-*,/,%`
