@@ -41,4 +41,7 @@ Behavior
 
 An actual person can do all sorts of things, but object behaviors usually relate to application context of some kind. In a business-application context, for instance, you might want to ask your Person object, “What is your body mass index (BMI)?” In response, Person would use the values of its height and weight attributes to calculate the BMI.
 
-**Object Oriented Programming is a lot more than what is mentioned above. For further learning, please refer to Object Oriented Programming articles online, and/or attend the Java - Intermediate class.**
+_**Object Oriented Programming is a lot more than what is mentioned above. For further learning, please refer to Object Oriented Programming articles online, and/or attend the Java - Intermediate class.**_
+
+Basic Intro is done! Let's code away!!
+
