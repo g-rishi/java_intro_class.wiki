@@ -36,3 +36,5 @@ What attributes can a person have? Some common ones include:
 * Weight
 * Profession 
 * Gender
+
+Behavior 
