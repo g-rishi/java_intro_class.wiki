@@ -38,3 +38,6 @@ What attributes can a person have? Some common ones include:
 * Gender
 
 Behavior 
+An actual person can do all sorts of things, but object behaviors usually relate to application context of some kind. In a business-application context, for instance, you might want to ask your Person object, “What is your body mass index (BMI)?” In response, Person would use the values of its height and weight attributes to calculate the BMI.
+
+**Object Oriented Programming is a lot more than what is mentioned above. For further learning, refer Object Oriented Programming articles online, and/or attend the Java - Intermediate class.**
