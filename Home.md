@@ -108,3 +108,9 @@ String - string literals.
 Arithmetic Operators
 
 `+,-,-*,/,%`
+
+Other important notes about working with data types 
+* Conversion
+* Integer division
+* Math class
+
