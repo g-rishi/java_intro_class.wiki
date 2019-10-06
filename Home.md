@@ -106,4 +106,5 @@ String - string literals.
     +name+"'s apartment'");
 ```
 Arithmetic Operators
+
 `+,-,-*,/,%`
