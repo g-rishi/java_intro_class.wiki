@@ -44,4 +44,10 @@ An actual person can do all sorts of things, but object behaviors usually relate
 _**Object Oriented Programming is a lot more than what is mentioned above. For further learning, please refer to Object Oriented Programming articles online, and/or attend the Java - Intermediate class.**_
 
 Basic Intro is done! Let's code away!!
+***
+```class Simple {
+  public static void main(String[] args) {
+    System.out.println("Hello world!");
+  }
+}```
 
