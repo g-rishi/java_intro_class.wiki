@@ -134,3 +134,10 @@ Use _final_ keyword to indicate that the variable cannot change during the execu
     
     System.out.print(name+ " has an account balance of $"+account_balance);
 ```
+
+***
+## Decision Structures
+### The _if_ statement
+Used to create a decision structure which allows the program to have more than one path of execution. The _if_ statement causes one or more statements to execute only when the statement is *true*.
+
+_Is it cold outside? If yes, wear a coat._
