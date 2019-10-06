@@ -45,10 +45,9 @@ _**Object Oriented Programming is a lot more than what is mentioned above. For f
 
 Basic Intro is done! Let's code away!!
 ***
-`class Simple {`
-  `public static void main(String[] args) {`
-    `System.out.println("Hello world!");`
-  `}`
-`}`
-***
+`class Simple {
+  public static void main(String[] args) {
+    System.out.println("Hello world!");
+  }
+}`
 
