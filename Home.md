@@ -14,5 +14,5 @@ _**The Java language**_
 * Like any programming language, the Java language has its own structure, syntax rules, and programming paradigm. 
 * The Java language’s programming paradigm is based on the concept of OOP, which the language’s features support.
 
-<div style="width:100%;height:0;padding-bottom:56%;position:relative;"><iframe src="https://giphy.com/embed/8L2mc89iC1fTq" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/code-8L2mc89iC1fTq">via GIPHY</a></p>
+![Java Syntax](https://gph.is/2cTTkTR)
  
